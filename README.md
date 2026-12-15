@@ -20,7 +20,9 @@ Sait Learn is a full-stack Digital SAT practice platform featuring 3,400+ struct
 
 
 ### Performance Analytics Dashboard
-![Dashboard](./screenshots/recenttests.png)
+![Dashboard](./screenshots/dashboard.png)
+
+![](./screenshots/recenttests.png)
 
 ## Technical Architecture
 
